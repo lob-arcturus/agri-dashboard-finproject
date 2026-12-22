@@ -2,6 +2,7 @@ import { useState } from "react";
 import Sidebar from "./components/Sidebar";
 import TopNav from "./components/TopNav";
 import Overview from "./components/overview/dataOverview";
+import PredictionsPage from "./components/predictions/PredictionsPage";
 import ClimatePage from "./components/climate/ClimatePage";
 import RisksPage from "./components/risks/RisksPage";
 import AboutPage from "./components/about/AboutPage";
@@ -9,6 +10,7 @@ import AboutPage from "./components/about/AboutPage";
 // Which component to show for each sidebar item
 const PAGES = {
   Dashboard: Overview,
+  Predictions: PredictionsPage,
   Climate: ClimatePage,
   Risks: RisksPage,
   About: AboutPage,
@@ -30,7 +32,6 @@ export default function App() {
             {Page ? (
               <Page />
             ) : (
-              // Predictions is not built yet
               <div className="bg-white rounded-xl p-8 shadow-sm border border-forest/20 text-ink/60">
                 The "{activeNav}" page is not built yet.
               </div>
