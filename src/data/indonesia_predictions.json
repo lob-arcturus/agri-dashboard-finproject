@@ -1,0 +1,3242 @@
+[
+ {
+  "Year":2000,
+  "Item":"Cassava",
+  "aktual":125305,
+  "pred":121763.0,
+  "metode":"Persistence",
+  "bawah":120422.0,
+  "atas":131163.0
+ },
+ {
+  "Year":2000,
+  "Item":"Maize",
+  "aktual":27649,
+  "pred":26629.0,
+  "metode":"Persistence",
+  "bawah":26336.0,
+  "atas":28685.0
+ },
+ {
+  "Year":2000,
+  "Item":"Potatoes",
+  "aktual":133759,
+  "pred":147199.0,
+  "metode":"Persistence",
+  "bawah":145578.0,
+  "atas":158562.0
+ },
+ {
+  "Year":2000,
+  "Item":"Rice, paddy",
+  "aktual":44007,
+  "pred":42519.0,
+  "metode":"Persistence",
+  "bawah":42051.0,
+  "atas":45801.0
+ },
+ {
+  "Year":2000,
+  "Item":"Soybeans",
+  "aktual":12335,
+  "pred":12013.0,
+  "metode":"Persistence",
+  "bawah":11881.0,
+  "atas":12940.0
+ },
+ {
+  "Year":2000,
+  "Item":"Sweet potatoes",
+  "aktual":94211,
+  "pred":96698.0,
+  "metode":"Persistence",
+  "bawah":95633.0,
+  "atas":104163.0
+ },
+ {
+  "Year":2001,
+  "Item":"Cassava",
+  "aktual":129407,
+  "pred":125305.0,
+  "metode":"Persistence",
+  "bawah":123925.0,
+  "atas":134978.0
+ },
+ {
+  "Year":2001,
+  "Item":"Maize",
+  "aktual":28446,
+  "pred":27649.0,
+  "metode":"Persistence",
+  "bawah":27344.0,
+  "atas":29783.0
+ },
+ {
+  "Year":2001,
+  "Item":"Potatoes",
+  "aktual":148495,
+  "pred":133759.0,
+  "metode":"Persistence",
+  "bawah":132286.0,
+  "atas":144085.0
+ },
+ {
+  "Year":2001,
+  "Item":"Rice, paddy",
+  "aktual":43879,
+  "pred":44007.0,
+  "metode":"Persistence",
+  "bawah":43522.0,
+  "atas":47404.0
+ },
+ {
+  "Year":2001,
+  "Item":"Soybeans",
+  "aktual":12181,
+  "pred":12335.0,
+  "metode":"Persistence",
+  "bawah":12199.0,
+  "atas":13287.0
+ },
+ {
+  "Year":2001,
+  "Item":"Sweet potatoes",
+  "aktual":96634,
+  "pred":94211.0,
+  "metode":"Persistence",
+  "bawah":93173.0,
+  "atas":101484.0
+ },
+ {
+  "Year":2002,
+  "Item":"Cassava",
+  "aktual":132491,
+  "pred":129407.0,
+  "metode":"Persistence",
+  "bawah":127982.0,
+  "atas":139397.0
+ },
+ {
+  "Year":2002,
+  "Item":"Maize",
+  "aktual":30655,
+  "pred":28446.0,
+  "metode":"Persistence",
+  "bawah":28133.0,
+  "atas":30642.0
+ },
+ {
+  "Year":2002,
+  "Item":"Potatoes",
+  "aktual":155903,
+  "pred":148495.0,
+  "metode":"Persistence",
+  "bawah":146859.0,
+  "atas":159958.0
+ },
+ {
+  "Year":2002,
+  "Item":"Rice, paddy",
+  "aktual":44691,
+  "pred":43879.0,
+  "metode":"Persistence",
+  "bawah":43396.0,
+  "atas":47266.0
+ },
+ {
+  "Year":2002,
+  "Item":"Soybeans",
+  "aktual":12360,
+  "pred":12181.0,
+  "metode":"Persistence",
+  "bawah":12047.0,
+  "atas":13121.0
+ },
+ {
+  "Year":2002,
+  "Item":"Sweet potatoes",
+  "aktual":99940,
+  "pred":96634.0,
+  "metode":"Persistence",
+  "bawah":95570.0,
+  "atas":104094.0
+ },
+ {
+  "Year":2005,
+  "Item":"Cassava",
+  "aktual":159224,
+  "pred":154679.0,
+  "metode":"Persistence",
+  "bawah":152975.0,
+  "atas":166620.0
+ },
+ {
+  "Year":2005,
+  "Item":"Maize",
+  "aktual":34539,
+  "pred":33439.0,
+  "metode":"Persistence",
+  "bawah":33071.0,
+  "atas":36020.0
+ },
+ {
+  "Year":2005,
+  "Item":"Potatoes",
+  "aktual":164014,
+  "pred":163870.0,
+  "metode":"Persistence",
+  "bawah":162065.0,
+  "atas":176520.0
+ },
+ {
+  "Year":2005,
+  "Item":"Rice, paddy",
+  "aktual":45739,
+  "pred":45365.0,
+  "metode":"Persistence",
+  "bawah":44865.0,
+  "atas":48867.0
+ },
+ {
+  "Year":2005,
+  "Item":"Soybeans",
+  "aktual":13006,
+  "pred":12801.0,
+  "metode":"Persistence",
+  "bawah":12660.0,
+  "atas":13789.0
+ },
+ {
+  "Year":2005,
+  "Item":"Sweet potatoes",
+  "aktual":104128,
+  "pred":103053.0,
+  "metode":"Persistence",
+  "bawah":101918.0,
+  "atas":111008.0
+ },
+ {
+  "Year":2006,
+  "Item":"Cassava",
+  "aktual":162829,
+  "pred":159224.0,
+  "metode":"Persistence",
+  "bawah":157470.0,
+  "atas":171515.0
+ },
+ {
+  "Year":2006,
+  "Item":"Maize",
+  "aktual":34699,
+  "pred":34539.0,
+  "metode":"Persistence",
+  "bawah":34159.0,
+  "atas":37205.0
+ },
+ {
+  "Year":2006,
+  "Item":"Potatoes",
+  "aktual":169363,
+  "pred":164014.0,
+  "metode":"Persistence",
+  "bawah":162207.0,
+  "atas":176675.0
+ },
+ {
+  "Year":2006,
+  "Item":"Rice, paddy",
+  "aktual":46201,
+  "pred":45739.0,
+  "metode":"Persistence",
+  "bawah":45235.0,
+  "atas":49270.0
+ },
+ {
+  "Year":2006,
+  "Item":"Soybeans",
+  "aktual":12878,
+  "pred":13006.0,
+  "metode":"Persistence",
+  "bawah":12863.0,
+  "atas":14010.0
+ },
+ {
+  "Year":2006,
+  "Item":"Sweet potatoes",
+  "aktual":105267,
+  "pred":104128.0,
+  "metode":"Persistence",
+  "bawah":102981.0,
+  "atas":112166.0
+ },
+ {
+  "Year":2007,
+  "Item":"Cassava",
+  "aktual":166362,
+  "pred":162829.0,
+  "metode":"Persistence",
+  "bawah":161035.0,
+  "atas":175399.0
+ },
+ {
+  "Year":2007,
+  "Item":"Maize",
+  "aktual":36601,
+  "pred":34699.0,
+  "metode":"Persistence",
+  "bawah":34317.0,
+  "atas":37378.0
+ },
+ {
+  "Year":2007,
+  "Item":"Potatoes",
+  "aktual":160919,
+  "pred":169363.0,
+  "metode":"Persistence",
+  "bawah":167497.0,
+  "atas":182437.0
+ },
+ {
+  "Year":2007,
+  "Item":"Rice, paddy",
+  "aktual":47052,
+  "pred":46201.0,
+  "metode":"Persistence",
+  "bawah":45692.0,
+  "atas":49768.0
+ },
+ {
+  "Year":2007,
+  "Item":"Soybeans",
+  "aktual":12908,
+  "pred":12878.0,
+  "metode":"Persistence",
+  "bawah":12736.0,
+  "atas":13872.0
+ },
+ {
+  "Year":2007,
+  "Item":"Sweet potatoes",
+  "aktual":106643,
+  "pred":105267.0,
+  "metode":"Persistence",
+  "bawah":104107.0,
+  "atas":113393.0
+ },
+ {
+  "Year":2008,
+  "Item":"Cassava",
+  "aktual":180950,
+  "pred":166362.0,
+  "metode":"Persistence",
+  "bawah":164529.0,
+  "atas":179204.0
+ },
+ {
+  "Year":2008,
+  "Item":"Maize",
+  "aktual":40776,
+  "pred":36601.0,
+  "metode":"Persistence",
+  "bawah":36198.0,
+  "atas":39426.0
+ },
+ {
+  "Year":2008,
+  "Item":"Potatoes",
+  "aktual":166719,
+  "pred":160919.0,
+  "metode":"Persistence",
+  "bawah":159146.0,
+  "atas":173341.0
+ },
+ {
+  "Year":2008,
+  "Item":"Rice, paddy",
+  "aktual":48948,
+  "pred":47052.0,
+  "metode":"Persistence",
+  "bawah":46534.0,
+  "atas":50684.0
+ },
+ {
+  "Year":2008,
+  "Item":"Soybeans",
+  "aktual":13119,
+  "pred":12908.0,
+  "metode":"Persistence",
+  "bawah":12766.0,
+  "atas":13904.0
+ },
+ {
+  "Year":2008,
+  "Item":"Sweet potatoes",
+  "aktual":107743,
+  "pred":106643.0,
+  "metode":"Persistence",
+  "bawah":105468.0,
+  "atas":114875.0
+ },
+ {
+  "Year":2009,
+  "Item":"Cassava",
+  "aktual":187461,
+  "pred":180950.0,
+  "metode":"Persistence",
+  "bawah":178957.0,
+  "atas":194919.0
+ },
+ {
+  "Year":2009,
+  "Item":"Maize",
+  "aktual":42372,
+  "pred":40776.0,
+  "metode":"Persistence",
+  "bawah":40327.0,
+  "atas":43924.0
+ },
+ {
+  "Year":2009,
+  "Item":"Potatoes",
+  "aktual":165123,
+  "pred":166719.0,
+  "metode":"Persistence",
+  "bawah":164883.0,
+  "atas":179589.0
+ },
+ {
+  "Year":2009,
+  "Item":"Rice, paddy",
+  "aktual":49985,
+  "pred":48948.0,
+  "metode":"Persistence",
+  "bawah":48409.0,
+  "atas":52727.0
+ },
+ {
+  "Year":2009,
+  "Item":"Soybeans",
+  "aktual":13483,
+  "pred":13119.0,
+  "metode":"Persistence",
+  "bawah":12974.0,
+  "atas":14132.0
+ },
+ {
+  "Year":2009,
+  "Item":"Sweet potatoes",
+  "aktual":111920,
+  "pred":107743.0,
+  "metode":"Persistence",
+  "bawah":106556.0,
+  "atas":116060.0
+ },
+ {
+  "Year":2010,
+  "Item":"Cassava",
+  "aktual":202174,
+  "pred":187461.0,
+  "metode":"Persistence",
+  "bawah":185396.0,
+  "atas":201932.0
+ },
+ {
+  "Year":2010,
+  "Item":"Maize",
+  "aktual":44359,
+  "pred":42372.0,
+  "metode":"Persistence",
+  "bawah":41905.0,
+  "atas":45643.0
+ },
+ {
+  "Year":2010,
+  "Item":"Potatoes",
+  "aktual":159445,
+  "pred":165123.0,
+  "metode":"Persistence",
+  "bawah":163304.0,
+  "atas":177870.0
+ },
+ {
+  "Year":2010,
+  "Item":"Rice, paddy",
+  "aktual":50153,
+  "pred":49985.0,
+  "metode":"Persistence",
+  "bawah":49434.0,
+  "atas":53844.0
+ },
+ {
+  "Year":2010,
+  "Item":"Soybeans",
+  "aktual":13726,
+  "pred":13483.0,
+  "metode":"Persistence",
+  "bawah":13334.0,
+  "atas":14524.0
+ },
+ {
+  "Year":2010,
+  "Item":"Sweet potatoes",
+  "aktual":113272,
+  "pred":111920.0,
+  "metode":"Persistence",
+  "bawah":110687.0,
+  "atas":120560.0
+ },
+ {
+  "Year":2011,
+  "Item":"Cassava",
+  "aktual":202955,
+  "pred":202174.0,
+  "metode":"Persistence",
+  "bawah":199947.0,
+  "atas":217781.0
+ },
+ {
+  "Year":2011,
+  "Item":"Maize",
+  "aktual":45652,
+  "pred":44359.0,
+  "metode":"Persistence",
+  "bawah":43870.0,
+  "atas":47783.0
+ },
+ {
+  "Year":2011,
+  "Item":"Potatoes",
+  "aktual":159562,
+  "pred":159445.0,
+  "metode":"Persistence",
+  "bawah":157689.0,
+  "atas":171753.0
+ },
+ {
+  "Year":2011,
+  "Item":"Rice, paddy",
+  "aktual":49802,
+  "pred":50153.0,
+  "metode":"Persistence",
+  "bawah":49601.0,
+  "atas":54025.0
+ },
+ {
+  "Year":2011,
+  "Item":"Soybeans",
+  "aktual":13681,
+  "pred":13726.0,
+  "metode":"Persistence",
+  "bawah":13575.0,
+  "atas":14786.0
+ },
+ {
+  "Year":2011,
+  "Item":"Sweet potatoes",
+  "aktual":123289,
+  "pred":113272.0,
+  "metode":"Persistence",
+  "bawah":112024.0,
+  "atas":122016.0
+ },
+ {
+  "Year":2012,
+  "Item":"Cassava",
+  "aktual":214018,
+  "pred":202955.0,
+  "metode":"Persistence",
+  "bawah":200719.0,
+  "atas":218622.0
+ },
+ {
+  "Year":2012,
+  "Item":"Maize",
+  "aktual":48987,
+  "pred":45652.0,
+  "metode":"Persistence",
+  "bawah":45149.0,
+  "atas":49176.0
+ },
+ {
+  "Year":2012,
+  "Item":"Potatoes",
+  "aktual":165820,
+  "pred":159562.0,
+  "metode":"Persistence",
+  "bawah":157804.0,
+  "atas":171879.0
+ },
+ {
+  "Year":2012,
+  "Item":"Rice, paddy",
+  "aktual":51360,
+  "pred":49802.0,
+  "metode":"Persistence",
+  "bawah":49253.0,
+  "atas":53646.0
+ },
+ {
+  "Year":2012,
+  "Item":"Soybeans",
+  "aktual":14854,
+  "pred":13681.0,
+  "metode":"Persistence",
+  "bawah":13530.0,
+  "atas":14737.0
+ },
+ {
+  "Year":2012,
+  "Item":"Sweet potatoes",
+  "aktual":139290,
+  "pred":123289.0,
+  "metode":"Persistence",
+  "bawah":121931.0,
+  "atas":132806.0
+ },
+ {
+  "Year":2013,
+  "Item":"Cassava",
+  "aktual":224601,
+  "pred":214018.0,
+  "metode":"Persistence",
+  "bawah":211661.0,
+  "atas":230539.0
+ },
+ {
+  "Year":2013,
+  "Item":"Maize",
+  "aktual":48441,
+  "pred":48987.0,
+  "metode":"Persistence",
+  "bawah":48447.0,
+  "atas":52769.0
+ },
+ {
+  "Year":2013,
+  "Item":"Potatoes",
+  "aktual":160184,
+  "pred":165820.0,
+  "metode":"Persistence",
+  "bawah":163993.0,
+  "atas":178621.0
+ },
+ {
+  "Year":2013,
+  "Item":"Rice, paddy",
+  "aktual":51520,
+  "pred":51360.0,
+  "metode":"Persistence",
+  "bawah":50794.0,
+  "atas":55325.0
+ },
+ {
+  "Year":2013,
+  "Item":"Soybeans",
+  "aktual":14161,
+  "pred":14854.0,
+  "metode":"Persistence",
+  "bawah":14690.0,
+  "atas":16001.0
+ },
+ {
+  "Year":2013,
+  "Item":"Sweet potatoes",
+  "aktual":147465,
+  "pred":139290.0,
+  "metode":"Persistence",
+  "bawah":137756.0,
+  "atas":150043.0
+ },
+ {
+  "Year":2000,
+  "Item":"Cassava",
+  "aktual":125305,
+  "pred":121883.0,
+  "metode":"Persistence + drift",
+  "bawah":118816.0,
+  "atas":127897.0
+ },
+ {
+  "Year":2000,
+  "Item":"Maize",
+  "aktual":27649,
+  "pred":27295.0,
+  "metode":"Persistence + drift",
+  "bawah":26608.0,
+  "atas":28642.0
+ },
+ {
+  "Year":2000,
+  "Item":"Potatoes",
+  "aktual":133759,
+  "pred":147830.0,
+  "metode":"Persistence + drift",
+  "bawah":144111.0,
+  "atas":155125.0
+ },
+ {
+  "Year":2000,
+  "Item":"Rice, paddy",
+  "aktual":44007,
+  "pred":42464.0,
+  "metode":"Persistence + drift",
+  "bawah":41396.0,
+  "atas":44559.0
+ },
+ {
+  "Year":2000,
+  "Item":"Soybeans",
+  "aktual":12335,
+  "pred":12113.0,
+  "metode":"Persistence + drift",
+  "bawah":11808.0,
+  "atas":12711.0
+ },
+ {
+  "Year":2000,
+  "Item":"Sweet potatoes",
+  "aktual":94211,
+  "pred":96951.0,
+  "metode":"Persistence + drift",
+  "bawah":94512.0,
+  "atas":101735.0
+ },
+ {
+  "Year":2001,
+  "Item":"Cassava",
+  "aktual":129407,
+  "pred":125776.0,
+  "metode":"Persistence + drift",
+  "bawah":122612.0,
+  "atas":131983.0
+ },
+ {
+  "Year":2001,
+  "Item":"Maize",
+  "aktual":28446,
+  "pred":28377.0,
+  "metode":"Persistence + drift",
+  "bawah":27663.0,
+  "atas":29777.0
+ },
+ {
+  "Year":2001,
+  "Item":"Potatoes",
+  "aktual":148495,
+  "pred":132996.0,
+  "metode":"Persistence + drift",
+  "bawah":129650.0,
+  "atas":139558.0
+ },
+ {
+  "Year":2001,
+  "Item":"Rice, paddy",
+  "aktual":43879,
+  "pred":44107.0,
+  "metode":"Persistence + drift",
+  "bawah":42998.0,
+  "atas":46284.0
+ },
+ {
+  "Year":2001,
+  "Item":"Soybeans",
+  "aktual":12181,
+  "pred":12460.0,
+  "metode":"Persistence + drift",
+  "bawah":12147.0,
+  "atas":13075.0
+ },
+ {
+  "Year":2001,
+  "Item":"Sweet potatoes",
+  "aktual":96634,
+  "pred":94187.0,
+  "metode":"Persistence + drift",
+  "bawah":91818.0,
+  "atas":98835.0
+ },
+ {
+  "Year":2002,
+  "Item":"Cassava",
+  "aktual":132491,
+  "pred":130230.0,
+  "metode":"Persistence + drift",
+  "bawah":126954.0,
+  "atas":136656.0
+ },
+ {
+  "Year":2002,
+  "Item":"Maize",
+  "aktual":30655,
+  "pred":29201.0,
+  "metode":"Persistence + drift",
+  "bawah":28467.0,
+  "atas":30642.0
+ },
+ {
+  "Year":2002,
+  "Item":"Potatoes",
+  "aktual":155903,
+  "pred":149135.0,
+  "metode":"Persistence + drift",
+  "bawah":145383.0,
+  "atas":156494.0
+ },
+ {
+  "Year":2002,
+  "Item":"Rice, paddy",
+  "aktual":44691,
+  "pred":43958.0,
+  "metode":"Persistence + drift",
+  "bawah":42852.0,
+  "atas":46127.0
+ },
+ {
+  "Year":2002,
+  "Item":"Soybeans",
+  "aktual":12360,
+  "pred":12279.0,
+  "metode":"Persistence + drift",
+  "bawah":11971.0,
+  "atas":12885.0
+ },
+ {
+  "Year":2002,
+  "Item":"Sweet potatoes",
+  "aktual":99940,
+  "pred":96835.0,
+  "metode":"Persistence + drift",
+  "bawah":94399.0,
+  "atas":101613.0
+ },
+ {
+  "Year":2005,
+  "Item":"Cassava",
+  "aktual":159224,
+  "pred":155886.0,
+  "metode":"Persistence + drift",
+  "bawah":151964.0,
+  "atas":163578.0
+ },
+ {
+  "Year":2005,
+  "Item":"Maize",
+  "aktual":34539,
+  "pred":34466.0,
+  "metode":"Persistence + drift",
+  "bawah":33599.0,
+  "atas":36167.0
+ },
+ {
+  "Year":2005,
+  "Item":"Potatoes",
+  "aktual":164014,
+  "pred":165186.0,
+  "metode":"Persistence + drift",
+  "bawah":161030.0,
+  "atas":173337.0
+ },
+ {
+  "Year":2005,
+  "Item":"Rice, paddy",
+  "aktual":45739,
+  "pred":45509.0,
+  "metode":"Persistence + drift",
+  "bawah":44365.0,
+  "atas":47755.0
+ },
+ {
+  "Year":2005,
+  "Item":"Soybeans",
+  "aktual":13006,
+  "pred":12911.0,
+  "metode":"Persistence + drift",
+  "bawah":12587.0,
+  "atas":13549.0
+ },
+ {
+  "Year":2005,
+  "Item":"Sweet potatoes",
+  "aktual":104128,
+  "pred":103539.0,
+  "metode":"Persistence + drift",
+  "bawah":100935.0,
+  "atas":108649.0
+ },
+ {
+  "Year":2006,
+  "Item":"Cassava",
+  "aktual":162829,
+  "pred":160728.0,
+  "metode":"Persistence + drift",
+  "bawah":156685.0,
+  "atas":168660.0
+ },
+ {
+  "Year":2006,
+  "Item":"Maize",
+  "aktual":34699,
+  "pred":35606.0,
+  "metode":"Persistence + drift",
+  "bawah":34710.0,
+  "atas":37363.0
+ },
+ {
+  "Year":2006,
+  "Item":"Potatoes",
+  "aktual":169363,
+  "pred":165240.0,
+  "metode":"Persistence + drift",
+  "bawah":161083.0,
+  "atas":173394.0
+ },
+ {
+  "Year":2006,
+  "Item":"Rice, paddy",
+  "aktual":46201,
+  "pred":45902.0,
+  "metode":"Persistence + drift",
+  "bawah":44748.0,
+  "atas":48168.0
+ },
+ {
+  "Year":2006,
+  "Item":"Soybeans",
+  "aktual":12878,
+  "pred":13126.0,
+  "metode":"Persistence + drift",
+  "bawah":12795.0,
+  "atas":13773.0
+ },
+ {
+  "Year":2006,
+  "Item":"Sweet potatoes",
+  "aktual":105267,
+  "pred":104665.0,
+  "metode":"Persistence + drift",
+  "bawah":102032.0,
+  "atas":109830.0
+ },
+ {
+  "Year":2007,
+  "Item":"Cassava",
+  "aktual":166362,
+  "pred":164520.0,
+  "metode":"Persistence + drift",
+  "bawah":160381.0,
+  "atas":172638.0
+ },
+ {
+  "Year":2007,
+  "Item":"Maize",
+  "aktual":36601,
+  "pred":35705.0,
+  "metode":"Persistence + drift",
+  "bawah":34806.0,
+  "atas":37467.0
+ },
+ {
+  "Year":2007,
+  "Item":"Potatoes",
+  "aktual":160919,
+  "pred":170930.0,
+  "metode":"Persistence + drift",
+  "bawah":166630.0,
+  "atas":179365.0
+ },
+ {
+  "Year":2007,
+  "Item":"Rice, paddy",
+  "aktual":47052,
+  "pred":46388.0,
+  "metode":"Persistence + drift",
+  "bawah":45221.0,
+  "atas":48677.0
+ },
+ {
+  "Year":2007,
+  "Item":"Soybeans",
+  "aktual":12908,
+  "pred":12979.0,
+  "metode":"Persistence + drift",
+  "bawah":12652.0,
+  "atas":13619.0
+ },
+ {
+  "Year":2007,
+  "Item":"Sweet potatoes",
+  "aktual":106643,
+  "pred":105853.0,
+  "metode":"Persistence + drift",
+  "bawah":103190.0,
+  "atas":111077.0
+ },
+ {
+  "Year":2008,
+  "Item":"Cassava",
+  "aktual":180950,
+  "pred":168214.0,
+  "metode":"Persistence + drift",
+  "bawah":163983.0,
+  "atas":176515.0
+ },
+ {
+  "Year":2008,
+  "Item":"Maize",
+  "aktual":40776,
+  "pred":37724.0,
+  "metode":"Persistence + drift",
+  "bawah":36775.0,
+  "atas":39586.0
+ },
+ {
+  "Year":2008,
+  "Item":"Potatoes",
+  "aktual":166719,
+  "pred":161756.0,
+  "metode":"Persistence + drift",
+  "bawah":157686.0,
+  "atas":169738.0
+ },
+ {
+  "Year":2008,
+  "Item":"Rice, paddy",
+  "aktual":48948,
+  "pred":47287.0,
+  "metode":"Persistence + drift",
+  "bawah":46097.0,
+  "atas":49620.0
+ },
+ {
+  "Year":2008,
+  "Item":"Soybeans",
+  "aktual":13119,
+  "pred":13004.0,
+  "metode":"Persistence + drift",
+  "bawah":12677.0,
+  "atas":13646.0
+ },
+ {
+  "Year":2008,
+  "Item":"Sweet potatoes",
+  "aktual":107743,
+  "pred":107290.0,
+  "metode":"Persistence + drift",
+  "bawah":104591.0,
+  "atas":112584.0
+ },
+ {
+  "Year":2009,
+  "Item":"Cassava",
+  "aktual":187461,
+  "pred":183801.0,
+  "metode":"Persistence + drift",
+  "bawah":179177.0,
+  "atas":192871.0
+ },
+ {
+  "Year":2009,
+  "Item":"Maize",
+  "aktual":42372,
+  "pred":42232.0,
+  "metode":"Persistence + drift",
+  "bawah":41170.0,
+  "atas":44316.0
+ },
+ {
+  "Year":2009,
+  "Item":"Potatoes",
+  "aktual":165123,
+  "pred":167903.0,
+  "metode":"Persistence + drift",
+  "bawah":163679.0,
+  "atas":176188.0
+ },
+ {
+  "Year":2009,
+  "Item":"Rice, paddy",
+  "aktual":49985,
+  "pred":49299.0,
+  "metode":"Persistence + drift",
+  "bawah":48058.0,
+  "atas":51731.0
+ },
+ {
+  "Year":2009,
+  "Item":"Soybeans",
+  "aktual":13483,
+  "pred":13224.0,
+  "metode":"Persistence + drift",
+  "bawah":12891.0,
+  "atas":13877.0
+ },
+ {
+  "Year":2009,
+  "Item":"Sweet potatoes",
+  "aktual":111920,
+  "pred":108425.0,
+  "metode":"Persistence + drift",
+  "bawah":105698.0,
+  "atas":113776.0
+ },
+ {
+  "Year":2010,
+  "Item":"Cassava",
+  "aktual":202174,
+  "pred":190636.0,
+  "metode":"Persistence + drift",
+  "bawah":185840.0,
+  "atas":200043.0
+ },
+ {
+  "Year":2010,
+  "Item":"Maize",
+  "aktual":44359,
+  "pred":43894.0,
+  "metode":"Persistence + drift",
+  "bawah":42789.0,
+  "atas":46060.0
+ },
+ {
+  "Year":2010,
+  "Item":"Potatoes",
+  "aktual":159445,
+  "pred":166132.0,
+  "metode":"Persistence + drift",
+  "bawah":161953.0,
+  "atas":174330.0
+ },
+ {
+  "Year":2010,
+  "Item":"Rice, paddy",
+  "aktual":50153,
+  "pred":50384.0,
+  "metode":"Persistence + drift",
+  "bawah":49116.0,
+  "atas":52870.0
+ },
+ {
+  "Year":2010,
+  "Item":"Soybeans",
+  "aktual":13726,
+  "pred":13607.0,
+  "metode":"Persistence + drift",
+  "bawah":13264.0,
+  "atas":14278.0
+ },
+ {
+  "Year":2010,
+  "Item":"Sweet potatoes",
+  "aktual":113272,
+  "pred":112839.0,
+  "metode":"Persistence + drift",
+  "bawah":110000.0,
+  "atas":118407.0
+ },
+ {
+  "Year":2011,
+  "Item":"Cassava",
+  "aktual":202955,
+  "pred":206270.0,
+  "metode":"Persistence + drift",
+  "bawah":201081.0,
+  "atas":216449.0
+ },
+ {
+  "Year":2011,
+  "Item":"Maize",
+  "aktual":45652,
+  "pred":45979.0,
+  "metode":"Persistence + drift",
+  "bawah":44822.0,
+  "atas":48248.0
+ },
+ {
+  "Year":2011,
+  "Item":"Potatoes",
+  "aktual":159562,
+  "pred":160054.0,
+  "metode":"Persistence + drift",
+  "bawah":156027.0,
+  "atas":167952.0
+ },
+ {
+  "Year":2011,
+  "Item":"Rice, paddy",
+  "aktual":49802,
+  "pred":50540.0,
+  "metode":"Persistence + drift",
+  "bawah":49269.0,
+  "atas":53034.0
+ },
+ {
+  "Year":2011,
+  "Item":"Soybeans",
+  "aktual":13681,
+  "pred":13858.0,
+  "metode":"Persistence + drift",
+  "bawah":13510.0,
+  "atas":14542.0
+ },
+ {
+  "Year":2011,
+  "Item":"Sweet potatoes",
+  "aktual":123289,
+  "pred":114227.0,
+  "metode":"Persistence + drift",
+  "bawah":111353.0,
+  "atas":119863.0
+ },
+ {
+  "Year":2012,
+  "Item":"Cassava",
+  "aktual":214018,
+  "pred":206891.0,
+  "metode":"Persistence + drift",
+  "bawah":201686.0,
+  "atas":217100.0
+ },
+ {
+  "Year":2012,
+  "Item":"Maize",
+  "aktual":48987,
+  "pred":47301.0,
+  "metode":"Persistence + drift",
+  "bawah":46111.0,
+  "atas":49635.0
+ },
+ {
+  "Year":2012,
+  "Item":"Potatoes",
+  "aktual":165820,
+  "pred":160145.0,
+  "metode":"Persistence + drift",
+  "bawah":156116.0,
+  "atas":168048.0
+ },
+ {
+  "Year":2012,
+  "Item":"Rice, paddy",
+  "aktual":51360,
+  "pred":50148.0,
+  "metode":"Persistence + drift",
+  "bawah":48886.0,
+  "atas":52622.0
+ },
+ {
+  "Year":2012,
+  "Item":"Soybeans",
+  "aktual":14854,
+  "pred":13804.0,
+  "metode":"Persistence + drift",
+  "bawah":13456.0,
+  "atas":14485.0
+ },
+ {
+  "Year":2012,
+  "Item":"Sweet potatoes",
+  "aktual":139290,
+  "pred":124829.0,
+  "metode":"Persistence + drift",
+  "bawah":121688.0,
+  "atas":130988.0
+ },
+ {
+  "Year":2013,
+  "Item":"Cassava",
+  "aktual":224601,
+  "pred":218538.0,
+  "metode":"Persistence + drift",
+  "bawah":213040.0,
+  "atas":229322.0
+ },
+ {
+  "Year":2013,
+  "Item":"Maize",
+  "aktual":48441,
+  "pred":50846.0,
+  "metode":"Persistence + drift",
+  "bawah":49567.0,
+  "atas":53355.0
+ },
+ {
+  "Year":2013,
+  "Item":"Potatoes",
+  "aktual":160184,
+  "pred":166716.0,
+  "metode":"Persistence + drift",
+  "bawah":162522.0,
+  "atas":174943.0
+ },
+ {
+  "Year":2013,
+  "Item":"Rice, paddy",
+  "aktual":51520,
+  "pred":51778.0,
+  "metode":"Persistence + drift",
+  "bawah":50476.0,
+  "atas":54333.0
+ },
+ {
+  "Year":2013,
+  "Item":"Soybeans",
+  "aktual":14161,
+  "pred":15042.0,
+  "metode":"Persistence + drift",
+  "bawah":14664.0,
+  "atas":15785.0
+ },
+ {
+  "Year":2013,
+  "Item":"Sweet potatoes",
+  "aktual":147465,
+  "pred":141804.0,
+  "metode":"Persistence + drift",
+  "bawah":138237.0,
+  "atas":148802.0
+ },
+ {
+  "Year":2000,
+  "Item":"Cassava",
+  "aktual":125305,
+  "pred":119609.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":115694.0,
+  "atas":125225.0
+ },
+ {
+  "Year":2000,
+  "Item":"Maize",
+  "aktual":27649,
+  "pred":26786.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":25909.0,
+  "atas":28043.0
+ },
+ {
+  "Year":2000,
+  "Item":"Potatoes",
+  "aktual":133759,
+  "pred":145073.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":140324.0,
+  "atas":151884.0
+ },
+ {
+  "Year":2000,
+  "Item":"Rice, paddy",
+  "aktual":44007,
+  "pred":41672.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":40308.0,
+  "atas":43628.0
+ },
+ {
+  "Year":2000,
+  "Item":"Soybeans",
+  "aktual":12335,
+  "pred":11887.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":11498.0,
+  "atas":12445.0
+ },
+ {
+  "Year":2000,
+  "Item":"Sweet potatoes",
+  "aktual":94211,
+  "pred":95143.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":92028.0,
+  "atas":99610.0
+ },
+ {
+  "Year":2001,
+  "Item":"Cassava",
+  "aktual":129407,
+  "pred":126182.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":122052.0,
+  "atas":132107.0
+ },
+ {
+  "Year":2001,
+  "Item":"Maize",
+  "aktual":28446,
+  "pred":28468.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":27536.0,
+  "atas":29805.0
+ },
+ {
+  "Year":2001,
+  "Item":"Potatoes",
+  "aktual":148495,
+  "pred":133425.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":129058.0,
+  "atas":139690.0
+ },
+ {
+  "Year":2001,
+  "Item":"Rice, paddy",
+  "aktual":43879,
+  "pred":44250.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":42801.0,
+  "atas":46327.0
+ },
+ {
+  "Year":2001,
+  "Item":"Soybeans",
+  "aktual":12181,
+  "pred":12501.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":12091.0,
+  "atas":13087.0
+ },
+ {
+  "Year":2001,
+  "Item":"Sweet potatoes",
+  "aktual":96634,
+  "pred":94491.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":91398.0,
+  "atas":98928.0
+ },
+ {
+  "Year":2002,
+  "Item":"Cassava",
+  "aktual":132491,
+  "pred":129122.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":124895.0,
+  "atas":135184.0
+ },
+ {
+  "Year":2002,
+  "Item":"Maize",
+  "aktual":30655,
+  "pred":28953.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":28005.0,
+  "atas":30312.0
+ },
+ {
+  "Year":2002,
+  "Item":"Potatoes",
+  "aktual":155903,
+  "pred":147866.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":143025.0,
+  "atas":154808.0
+ },
+ {
+  "Year":2002,
+  "Item":"Rice, paddy",
+  "aktual":44691,
+  "pred":43584.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":42157.0,
+  "atas":45630.0
+ },
+ {
+  "Year":2002,
+  "Item":"Soybeans",
+  "aktual":12360,
+  "pred":12175.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":11776.0,
+  "atas":12747.0
+ },
+ {
+  "Year":2002,
+  "Item":"Sweet potatoes",
+  "aktual":99940,
+  "pred":96011.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":92868.0,
+  "atas":100519.0
+ },
+ {
+  "Year":2005,
+  "Item":"Cassava",
+  "aktual":159224,
+  "pred":156373.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":151254.0,
+  "atas":163715.0
+ },
+ {
+  "Year":2005,
+  "Item":"Maize",
+  "aktual":34539,
+  "pred":34574.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":33442.0,
+  "atas":36197.0
+ },
+ {
+  "Year":2005,
+  "Item":"Potatoes",
+  "aktual":164014,
+  "pred":165702.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":160277.0,
+  "atas":173482.0
+ },
+ {
+  "Year":2005,
+  "Item":"Rice, paddy",
+  "aktual":45739,
+  "pred":45652.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":44157.0,
+  "atas":47795.0
+ },
+ {
+  "Year":2005,
+  "Item":"Soybeans",
+  "aktual":13006,
+  "pred":12952.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":12528.0,
+  "atas":13560.0
+ },
+ {
+  "Year":2005,
+  "Item":"Sweet potatoes",
+  "aktual":104128,
+  "pred":103863.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":100463.0,
+  "atas":108739.0
+ },
+ {
+  "Year":2006,
+  "Item":"Cassava",
+  "aktual":162829,
+  "pred":161691.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":156398.0,
+  "atas":169282.0
+ },
+ {
+  "Year":2006,
+  "Item":"Maize",
+  "aktual":34699,
+  "pred":35819.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":34646.0,
+  "atas":37500.0
+ },
+ {
+  "Year":2006,
+  "Item":"Potatoes",
+  "aktual":169363,
+  "pred":166230.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":160788.0,
+  "atas":174034.0
+ },
+ {
+  "Year":2006,
+  "Item":"Rice, paddy",
+  "aktual":46201,
+  "pred":46177.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":44666.0,
+  "atas":48345.0
+ },
+ {
+  "Year":2006,
+  "Item":"Soybeans",
+  "aktual":12878,
+  "pred":13204.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":12772.0,
+  "atas":13824.0
+ },
+ {
+  "Year":2006,
+  "Item":"Sweet potatoes",
+  "aktual":105267,
+  "pred":105292.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":101845.0,
+  "atas":110235.0
+ },
+ {
+  "Year":2007,
+  "Item":"Cassava",
+  "aktual":166362,
+  "pred":165481.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":160064.0,
+  "atas":173251.0
+ },
+ {
+  "Year":2007,
+  "Item":"Maize",
+  "aktual":36601,
+  "pred":35913.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":34738.0,
+  "atas":37600.0
+ },
+ {
+  "Year":2007,
+  "Item":"Potatoes",
+  "aktual":160919,
+  "pred":171929.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":166301.0,
+  "atas":180001.0
+ },
+ {
+  "Year":2007,
+  "Item":"Rice, paddy",
+  "aktual":47052,
+  "pred":46659.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":45131.0,
+  "atas":48849.0
+ },
+ {
+  "Year":2007,
+  "Item":"Soybeans",
+  "aktual":12908,
+  "pred":13055.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":12627.0,
+  "atas":13668.0
+ },
+ {
+  "Year":2007,
+  "Item":"Sweet potatoes",
+  "aktual":106643,
+  "pred":106472.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":102987.0,
+  "atas":111471.0
+ },
+ {
+  "Year":2008,
+  "Item":"Cassava",
+  "aktual":180950,
+  "pred":175010.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":169281.0,
+  "atas":183226.0
+ },
+ {
+  "Year":2008,
+  "Item":"Maize",
+  "aktual":40776,
+  "pred":39248.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":37963.0,
+  "atas":41091.0
+ },
+ {
+  "Year":2008,
+  "Item":"Potatoes",
+  "aktual":166719,
+  "pred":168290.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":162781.0,
+  "atas":176191.0
+ },
+ {
+  "Year":2008,
+  "Item":"Rice, paddy",
+  "aktual":48948,
+  "pred":49197.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":47587.0,
+  "atas":51507.0
+ },
+ {
+  "Year":2008,
+  "Item":"Soybeans",
+  "aktual":13119,
+  "pred":13530.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":13087.0,
+  "atas":14165.0
+ },
+ {
+  "Year":2008,
+  "Item":"Sweet potatoes",
+  "aktual":107743,
+  "pred":111624.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":107970.0,
+  "atas":116865.0
+ },
+ {
+  "Year":2009,
+  "Item":"Cassava",
+  "aktual":187461,
+  "pred":186549.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":180442.0,
+  "atas":195307.0
+ },
+ {
+  "Year":2009,
+  "Item":"Maize",
+  "aktual":42372,
+  "pred":42863.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":41460.0,
+  "atas":44876.0
+ },
+ {
+  "Year":2009,
+  "Item":"Potatoes",
+  "aktual":165123,
+  "pred":170413.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":164834.0,
+  "atas":178414.0
+ },
+ {
+  "Year":2009,
+  "Item":"Rice, paddy",
+  "aktual":49985,
+  "pred":50035.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":48398.0,
+  "atas":52385.0
+ },
+ {
+  "Year":2009,
+  "Item":"Soybeans",
+  "aktual":13483,
+  "pred":13422.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":12982.0,
+  "atas":14052.0
+ },
+ {
+  "Year":2009,
+  "Item":"Sweet potatoes",
+  "aktual":111920,
+  "pred":110046.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":106444.0,
+  "atas":115213.0
+ },
+ {
+  "Year":2010,
+  "Item":"Cassava",
+  "aktual":202174,
+  "pred":195567.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":189165.0,
+  "atas":204749.0
+ },
+ {
+  "Year":2010,
+  "Item":"Maize",
+  "aktual":44359,
+  "pred":45029.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":43555.0,
+  "atas":47143.0
+ },
+ {
+  "Year":2010,
+  "Item":"Potatoes",
+  "aktual":159445,
+  "pred":170430.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":164851.0,
+  "atas":178432.0
+ },
+ {
+  "Year":2010,
+  "Item":"Rice, paddy",
+  "aktual":50153,
+  "pred":51687.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":49995.0,
+  "atas":54114.0
+ },
+ {
+  "Year":2010,
+  "Item":"Soybeans",
+  "aktual":13726,
+  "pred":13959.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":13502.0,
+  "atas":14614.0
+ },
+ {
+  "Year":2010,
+  "Item":"Sweet potatoes",
+  "aktual":113272,
+  "pred":115758.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":111969.0,
+  "atas":121193.0
+ },
+ {
+  "Year":2011,
+  "Item":"Cassava",
+  "aktual":202955,
+  "pred":209855.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":202985.0,
+  "atas":219708.0
+ },
+ {
+  "Year":2011,
+  "Item":"Maize",
+  "aktual":45652,
+  "pred":46778.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":45247.0,
+  "atas":48974.0
+ },
+ {
+  "Year":2011,
+  "Item":"Potatoes",
+  "aktual":159562,
+  "pred":162835.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":157505.0,
+  "atas":170480.0
+ },
+ {
+  "Year":2011,
+  "Item":"Rice, paddy",
+  "aktual":49802,
+  "pred":51419.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":49735.0,
+  "atas":53833.0
+ },
+ {
+  "Year":2011,
+  "Item":"Soybeans",
+  "aktual":13681,
+  "pred":14099.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":13638.0,
+  "atas":14761.0
+ },
+ {
+  "Year":2011,
+  "Item":"Sweet potatoes",
+  "aktual":123289,
+  "pred":116212.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":112407.0,
+  "atas":121668.0
+ },
+ {
+  "Year":2012,
+  "Item":"Cassava",
+  "aktual":214018,
+  "pred":208176.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":201361.0,
+  "atas":217950.0
+ },
+ {
+  "Year":2012,
+  "Item":"Maize",
+  "aktual":48987,
+  "pred":47595.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":46037.0,
+  "atas":49830.0
+ },
+ {
+  "Year":2012,
+  "Item":"Potatoes",
+  "aktual":165820,
+  "pred":161140.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":155865.0,
+  "atas":168706.0
+ },
+ {
+  "Year":2012,
+  "Item":"Rice, paddy",
+  "aktual":51360,
+  "pred":50459.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":48807.0,
+  "atas":52828.0
+ },
+ {
+  "Year":2012,
+  "Item":"Soybeans",
+  "aktual":14854,
+  "pred":13889.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":13435.0,
+  "atas":14542.0
+ },
+ {
+  "Year":2012,
+  "Item":"Sweet potatoes",
+  "aktual":139290,
+  "pred":125604.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":121492.0,
+  "atas":131501.0
+ },
+ {
+  "Year":2013,
+  "Item":"Cassava",
+  "aktual":224601,
+  "pred":224348.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":217004.0,
+  "atas":234881.0
+ },
+ {
+  "Year":2013,
+  "Item":"Maize",
+  "aktual":48441,
+  "pred":52198.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":50489.0,
+  "atas":54648.0
+ },
+ {
+  "Year":2013,
+  "Item":"Potatoes",
+  "aktual":160184,
+  "pred":171148.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":165546.0,
+  "atas":179184.0
+ },
+ {
+  "Year":2013,
+  "Item":"Rice, paddy",
+  "aktual":51520,
+  "pred":53155.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":51415.0,
+  "atas":55651.0
+ },
+ {
+  "Year":2013,
+  "Item":"Soybeans",
+  "aktual":14161,
+  "pred":15442.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":14937.0,
+  "atas":16167.0
+ },
+ {
+  "Year":2013,
+  "Item":"Sweet potatoes",
+  "aktual":147465,
+  "pred":145574.0,
+  "metode":"Persistence + drift + iklim",
+  "bawah":140809.0,
+  "atas":152409.0
+ },
+ {
+  "Year":2000,
+  "Item":"Cassava",
+  "aktual":125305,
+  "pred":120679.0,
+  "metode":"Tren linear",
+  "bawah":119081.0,
+  "atas":135251.0
+ },
+ {
+  "Year":2000,
+  "Item":"Maize",
+  "aktual":27649,
+  "pred":27472.0,
+  "metode":"Tren linear",
+  "bawah":27108.0,
+  "atas":30790.0
+ },
+ {
+  "Year":2000,
+  "Item":"Potatoes",
+  "aktual":133759,
+  "pred":162281.0,
+  "metode":"Tren linear",
+  "bawah":160132.0,
+  "atas":181876.0
+ },
+ {
+  "Year":2000,
+  "Item":"Rice, paddy",
+  "aktual":44007,
+  "pred":43038.0,
+  "metode":"Tren linear",
+  "bawah":42468.0,
+  "atas":48235.0
+ },
+ {
+  "Year":2000,
+  "Item":"Soybeans",
+  "aktual":12335,
+  "pred":12166.0,
+  "metode":"Tren linear",
+  "bawah":12005.0,
+  "atas":13635.0
+ },
+ {
+  "Year":2000,
+  "Item":"Sweet potatoes",
+  "aktual":94211,
+  "pred":99302.0,
+  "metode":"Tren linear",
+  "bawah":97987.0,
+  "atas":111293.0
+ },
+ {
+  "Year":2001,
+  "Item":"Cassava",
+  "aktual":129407,
+  "pred":122373.0,
+  "metode":"Tren linear",
+  "bawah":120753.0,
+  "atas":137150.0
+ },
+ {
+  "Year":2001,
+  "Item":"Maize",
+  "aktual":28446,
+  "pred":28335.0,
+  "metode":"Tren linear",
+  "bawah":27960.0,
+  "atas":31756.0
+ },
+ {
+  "Year":2001,
+  "Item":"Potatoes",
+  "aktual":148495,
+  "pred":153132.0,
+  "metode":"Tren linear",
+  "bawah":151105.0,
+  "atas":171623.0
+ },
+ {
+  "Year":2001,
+  "Item":"Rice, paddy",
+  "aktual":43879,
+  "pred":43330.0,
+  "metode":"Tren linear",
+  "bawah":42756.0,
+  "atas":48562.0
+ },
+ {
+  "Year":2001,
+  "Item":"Soybeans",
+  "aktual":12181,
+  "pred":12338.0,
+  "metode":"Tren linear",
+  "bawah":12174.0,
+  "atas":13827.0
+ },
+ {
+  "Year":2001,
+  "Item":"Sweet potatoes",
+  "aktual":96634,
+  "pred":97932.0,
+  "metode":"Tren linear",
+  "bawah":96635.0,
+  "atas":109757.0
+ },
+ {
+  "Year":2002,
+  "Item":"Cassava",
+  "aktual":132491,
+  "pred":124920.0,
+  "metode":"Tren linear",
+  "bawah":123266.0,
+  "atas":140004.0
+ },
+ {
+  "Year":2002,
+  "Item":"Maize",
+  "aktual":30655,
+  "pred":29203.0,
+  "metode":"Tren linear",
+  "bawah":28816.0,
+  "atas":32729.0
+ },
+ {
+  "Year":2002,
+  "Item":"Potatoes",
+  "aktual":155903,
+  "pred":152098.0,
+  "metode":"Tren linear",
+  "bawah":150084.0,
+  "atas":170464.0
+ },
+ {
+  "Year":2002,
+  "Item":"Rice, paddy",
+  "aktual":44691,
+  "pred":43498.0,
+  "metode":"Tren linear",
+  "bawah":42922.0,
+  "atas":48751.0
+ },
+ {
+  "Year":2002,
+  "Item":"Soybeans",
+  "aktual":12360,
+  "pred":12404.0,
+  "metode":"Tren linear",
+  "bawah":12240.0,
+  "atas":13902.0
+ },
+ {
+  "Year":2002,
+  "Item":"Sweet potatoes",
+  "aktual":99940,
+  "pred":97776.0,
+  "metode":"Tren linear",
+  "bawah":96482.0,
+  "atas":109583.0
+ },
+ {
+  "Year":2005,
+  "Item":"Cassava",
+  "aktual":159224,
+  "pred":137461.0,
+  "metode":"Tren linear",
+  "bawah":135641.0,
+  "atas":154059.0
+ },
+ {
+  "Year":2005,
+  "Item":"Maize",
+  "aktual":34539,
+  "pred":33103.0,
+  "metode":"Tren linear",
+  "bawah":32664.0,
+  "atas":37100.0
+ },
+ {
+  "Year":2005,
+  "Item":"Potatoes",
+  "aktual":164014,
+  "pred":157747.0,
+  "metode":"Tren linear",
+  "bawah":155658.0,
+  "atas":176795.0
+ },
+ {
+  "Year":2005,
+  "Item":"Rice, paddy",
+  "aktual":45739,
+  "pred":44436.0,
+  "metode":"Tren linear",
+  "bawah":43848.0,
+  "atas":49802.0
+ },
+ {
+  "Year":2005,
+  "Item":"Soybeans",
+  "aktual":13006,
+  "pred":12793.0,
+  "metode":"Tren linear",
+  "bawah":12623.0,
+  "atas":14338.0
+ },
+ {
+  "Year":2005,
+  "Item":"Sweet potatoes",
+  "aktual":104128,
+  "pred":100610.0,
+  "metode":"Tren linear",
+  "bawah":99278.0,
+  "atas":112759.0
+ },
+ {
+  "Year":2006,
+  "Item":"Cassava",
+  "aktual":162829,
+  "pred":145215.0,
+  "metode":"Tren linear",
+  "bawah":143292.0,
+  "atas":162750.0
+ },
+ {
+  "Year":2006,
+  "Item":"Maize",
+  "aktual":34699,
+  "pred":34625.0,
+  "metode":"Tren linear",
+  "bawah":34167.0,
+  "atas":38806.0
+ },
+ {
+  "Year":2006,
+  "Item":"Potatoes",
+  "aktual":169363,
+  "pred":160360.0,
+  "metode":"Tren linear",
+  "bawah":158237.0,
+  "atas":179724.0
+ },
+ {
+  "Year":2006,
+  "Item":"Rice, paddy",
+  "aktual":46201,
+  "pred":44907.0,
+  "metode":"Tren linear",
+  "bawah":44312.0,
+  "atas":50329.0
+ },
+ {
+  "Year":2006,
+  "Item":"Soybeans",
+  "aktual":12878,
+  "pred":12977.0,
+  "metode":"Tren linear",
+  "bawah":12805.0,
+  "atas":14544.0
+ },
+ {
+  "Year":2006,
+  "Item":"Sweet potatoes",
+  "aktual":105267,
+  "pred":102068.0,
+  "metode":"Tren linear",
+  "bawah":100717.0,
+  "atas":114393.0
+ },
+ {
+  "Year":2007,
+  "Item":"Cassava",
+  "aktual":166362,
+  "pred":152037.0,
+  "metode":"Tren linear",
+  "bawah":150024.0,
+  "atas":170396.0
+ },
+ {
+  "Year":2007,
+  "Item":"Maize",
+  "aktual":36601,
+  "pred":35828.0,
+  "metode":"Tren linear",
+  "bawah":35354.0,
+  "atas":40154.0
+ },
+ {
+  "Year":2007,
+  "Item":"Potatoes",
+  "aktual":160919,
+  "pred":163681.0,
+  "metode":"Tren linear",
+  "bawah":161514.0,
+  "atas":183445.0
+ },
+ {
+  "Year":2007,
+  "Item":"Rice, paddy",
+  "aktual":47052,
+  "pred":45373.0,
+  "metode":"Tren linear",
+  "bawah":44772.0,
+  "atas":50852.0
+ },
+ {
+  "Year":2007,
+  "Item":"Soybeans",
+  "aktual":12908,
+  "pred":13079.0,
+  "metode":"Tren linear",
+  "bawah":12906.0,
+  "atas":14659.0
+ },
+ {
+  "Year":2007,
+  "Item":"Sweet potatoes",
+  "aktual":106643,
+  "pred":103443.0,
+  "metode":"Tren linear",
+  "bawah":102073.0,
+  "atas":115934.0
+ },
+ {
+  "Year":2008,
+  "Item":"Cassava",
+  "aktual":180950,
+  "pred":158235.0,
+  "metode":"Tren linear",
+  "bawah":156140.0,
+  "atas":177342.0
+ },
+ {
+  "Year":2008,
+  "Item":"Maize",
+  "aktual":40776,
+  "pred":37247.0,
+  "metode":"Tren linear",
+  "bawah":36753.0,
+  "atas":41744.0
+ },
+ {
+  "Year":2008,
+  "Item":"Potatoes",
+  "aktual":166719,
+  "pred":164179.0,
+  "metode":"Tren linear",
+  "bawah":162005.0,
+  "atas":184004.0
+ },
+ {
+  "Year":2008,
+  "Item":"Rice, paddy",
+  "aktual":48948,
+  "pred":45933.0,
+  "metode":"Tren linear",
+  "bawah":45325.0,
+  "atas":51479.0
+ },
+ {
+  "Year":2008,
+  "Item":"Soybeans",
+  "aktual":13119,
+  "pred":13165.0,
+  "metode":"Tren linear",
+  "bawah":12991.0,
+  "atas":14754.0
+ },
+ {
+  "Year":2008,
+  "Item":"Sweet potatoes",
+  "aktual":107743,
+  "pred":104826.0,
+  "metode":"Tren linear",
+  "bawah":103438.0,
+  "atas":117484.0
+ },
+ {
+  "Year":2009,
+  "Item":"Cassava",
+  "aktual":187461,
+  "pred":166353.0,
+  "metode":"Tren linear",
+  "bawah":164151.0,
+  "atas":186441.0
+ },
+ {
+  "Year":2009,
+  "Item":"Maize",
+  "aktual":42372,
+  "pred":39333.0,
+  "metode":"Tren linear",
+  "bawah":38812.0,
+  "atas":44082.0
+ },
+ {
+  "Year":2009,
+  "Item":"Potatoes",
+  "aktual":165123,
+  "pred":165885.0,
+  "metode":"Tren linear",
+  "bawah":163688.0,
+  "atas":185915.0
+ },
+ {
+  "Year":2009,
+  "Item":"Rice, paddy",
+  "aktual":49985,
+  "pred":46789.0,
+  "metode":"Tren linear",
+  "bawah":46170.0,
+  "atas":52439.0
+ },
+ {
+  "Year":2009,
+  "Item":"Soybeans",
+  "aktual":13483,
+  "pred":13280.0,
+  "metode":"Tren linear",
+  "bawah":13104.0,
+  "atas":14883.0
+ },
+ {
+  "Year":2009,
+  "Item":"Sweet potatoes",
+  "aktual":111920,
+  "pred":106159.0,
+  "metode":"Tren linear",
+  "bawah":104753.0,
+  "atas":118978.0
+ },
+ {
+  "Year":2010,
+  "Item":"Cassava",
+  "aktual":202174,
+  "pred":174393.0,
+  "metode":"Tren linear",
+  "bawah":172084.0,
+  "atas":195451.0
+ },
+ {
+  "Year":2010,
+  "Item":"Maize",
+  "aktual":44359,
+  "pred":41402.0,
+  "metode":"Tren linear",
+  "bawah":40854.0,
+  "atas":46401.0
+ },
+ {
+  "Year":2010,
+  "Item":"Potatoes",
+  "aktual":159445,
+  "pred":166908.0,
+  "metode":"Tren linear",
+  "bawah":164698.0,
+  "atas":187062.0
+ },
+ {
+  "Year":2010,
+  "Item":"Rice, paddy",
+  "aktual":50153,
+  "pred":47692.0,
+  "metode":"Tren linear",
+  "bawah":47061.0,
+  "atas":53451.0
+ },
+ {
+  "Year":2010,
+  "Item":"Soybeans",
+  "aktual":13726,
+  "pred":13448.0,
+  "metode":"Tren linear",
+  "bawah":13270.0,
+  "atas":15072.0
+ },
+ {
+  "Year":2010,
+  "Item":"Sweet potatoes",
+  "aktual":113272,
+  "pred":108094.0,
+  "metode":"Tren linear",
+  "bawah":106662.0,
+  "atas":121146.0
+ },
+ {
+  "Year":2011,
+  "Item":"Cassava",
+  "aktual":202955,
+  "pred":183907.0,
+  "metode":"Tren linear",
+  "bawah":181472.0,
+  "atas":206114.0
+ },
+ {
+  "Year":2011,
+  "Item":"Maize",
+  "aktual":45652,
+  "pred":43541.0,
+  "metode":"Tren linear",
+  "bawah":42964.0,
+  "atas":48798.0
+ },
+ {
+  "Year":2011,
+  "Item":"Potatoes",
+  "aktual":159562,
+  "pred":166567.0,
+  "metode":"Tren linear",
+  "bawah":164362.0,
+  "atas":186681.0
+ },
+ {
+  "Year":2011,
+  "Item":"Rice, paddy",
+  "aktual":49802,
+  "pred":48468.0,
+  "metode":"Tren linear",
+  "bawah":47827.0,
+  "atas":54321.0
+ },
+ {
+  "Year":2011,
+  "Item":"Soybeans",
+  "aktual":13681,
+  "pred":13634.0,
+  "metode":"Tren linear",
+  "bawah":13453.0,
+  "atas":15280.0
+ },
+ {
+  "Year":2011,
+  "Item":"Sweet potatoes",
+  "aktual":123289,
+  "pred":109945.0,
+  "metode":"Tren linear",
+  "bawah":108489.0,
+  "atas":123221.0
+ },
+ {
+  "Year":2012,
+  "Item":"Cassava",
+  "aktual":214018,
+  "pred":192224.0,
+  "metode":"Tren linear",
+  "bawah":189679.0,
+  "atas":215435.0
+ },
+ {
+  "Year":2012,
+  "Item":"Maize",
+  "aktual":48987,
+  "pred":45612.0,
+  "metode":"Tren linear",
+  "bawah":45008.0,
+  "atas":51120.0
+ },
+ {
+  "Year":2012,
+  "Item":"Potatoes",
+  "aktual":165820,
+  "pred":166295.0,
+  "metode":"Tren linear",
+  "bawah":164093.0,
+  "atas":186376.0
+ },
+ {
+  "Year":2012,
+  "Item":"Rice, paddy",
+  "aktual":51360,
+  "pred":49049.0,
+  "metode":"Tren linear",
+  "bawah":48400.0,
+  "atas":54972.0
+ },
+ {
+  "Year":2012,
+  "Item":"Soybeans",
+  "aktual":14854,
+  "pred":13779.0,
+  "metode":"Tren linear",
+  "bawah":13596.0,
+  "atas":15442.0
+ },
+ {
+  "Year":2012,
+  "Item":"Sweet potatoes",
+  "aktual":139290,
+  "pred":113274.0,
+  "metode":"Tren linear",
+  "bawah":111775.0,
+  "atas":126952.0
+ },
+ {
+  "Year":2013,
+  "Item":"Cassava",
+  "aktual":224601,
+  "pred":201286.0,
+  "metode":"Tren linear",
+  "bawah":198621.0,
+  "atas":225591.0
+ },
+ {
+  "Year":2013,
+  "Item":"Maize",
+  "aktual":48441,
+  "pred":47993.0,
+  "metode":"Tren linear",
+  "bawah":47358.0,
+  "atas":53788.0
+ },
+ {
+  "Year":2013,
+  "Item":"Potatoes",
+  "aktual":160184,
+  "pred":167198.0,
+  "metode":"Tren linear",
+  "bawah":164984.0,
+  "atas":187387.0
+ },
+ {
+  "Year":2013,
+  "Item":"Rice, paddy",
+  "aktual":51520,
+  "pred":49808.0,
+  "metode":"Tren linear",
+  "bawah":49149.0,
+  "atas":55823.0
+ },
+ {
+  "Year":2013,
+  "Item":"Soybeans",
+  "aktual":14161,
+  "pred":14104.0,
+  "metode":"Tren linear",
+  "bawah":13918.0,
+  "atas":15807.0
+ },
+ {
+  "Year":2013,
+  "Item":"Sweet potatoes",
+  "aktual":147465,
+  "pred":118677.0,
+  "metode":"Tren linear",
+  "bawah":117106.0,
+  "atas":133007.0
+ },
+ {
+  "Year":2000,
+  "Item":"Cassava",
+  "aktual":125305,
+  "pred":119607.0,
+  "metode":"Tren + iklim",
+  "bawah":116074.0,
+  "atas":132500.0
+ },
+ {
+  "Year":2000,
+  "Item":"Maize",
+  "aktual":27649,
+  "pred":27228.0,
+  "metode":"Tren + iklim",
+  "bawah":26424.0,
+  "atas":30163.0
+ },
+ {
+  "Year":2000,
+  "Item":"Potatoes",
+  "aktual":133759,
+  "pred":160839.0,
+  "metode":"Tren + iklim",
+  "bawah":156088.0,
+  "atas":178176.0
+ },
+ {
+  "Year":2000,
+  "Item":"Rice, paddy",
+  "aktual":44007,
+  "pred":42655.0,
+  "metode":"Tren + iklim",
+  "bawah":41395.0,
+  "atas":47253.0
+ },
+ {
+  "Year":2000,
+  "Item":"Soybeans",
+  "aktual":12335,
+  "pred":12058.0,
+  "metode":"Tren + iklim",
+  "bawah":11702.0,
+  "atas":13358.0
+ },
+ {
+  "Year":2000,
+  "Item":"Sweet potatoes",
+  "aktual":94211,
+  "pred":98419.0,
+  "metode":"Tren + iklim",
+  "bawah":95512.0,
+  "atas":109029.0
+ },
+ {
+  "Year":2001,
+  "Item":"Cassava",
+  "aktual":129407,
+  "pred":123268.0,
+  "metode":"Tren + iklim",
+  "bawah":119627.0,
+  "atas":136556.0
+ },
+ {
+  "Year":2001,
+  "Item":"Maize",
+  "aktual":28446,
+  "pred":28542.0,
+  "metode":"Tren + iklim",
+  "bawah":27699.0,
+  "atas":31619.0
+ },
+ {
+  "Year":2001,
+  "Item":"Potatoes",
+  "aktual":148495,
+  "pred":154253.0,
+  "metode":"Tren + iklim",
+  "bawah":149696.0,
+  "atas":170880.0
+ },
+ {
+  "Year":2001,
+  "Item":"Rice, paddy",
+  "aktual":43879,
+  "pred":43647.0,
+  "metode":"Tren + iklim",
+  "bawah":42358.0,
+  "atas":48352.0
+ },
+ {
+  "Year":2001,
+  "Item":"Soybeans",
+  "aktual":12181,
+  "pred":12428.0,
+  "metode":"Tren + iklim",
+  "bawah":12061.0,
+  "atas":13768.0
+ },
+ {
+  "Year":2001,
+  "Item":"Sweet potatoes",
+  "aktual":96634,
+  "pred":98649.0,
+  "metode":"Tren + iklim",
+  "bawah":95735.0,
+  "atas":109283.0
+ },
+ {
+  "Year":2002,
+  "Item":"Cassava",
+  "aktual":132491,
+  "pred":125922.0,
+  "metode":"Tren + iklim",
+  "bawah":122202.0,
+  "atas":139496.0
+ },
+ {
+  "Year":2002,
+  "Item":"Maize",
+  "aktual":30655,
+  "pred":29437.0,
+  "metode":"Tren + iklim",
+  "bawah":28568.0,
+  "atas":32611.0
+ },
+ {
+  "Year":2002,
+  "Item":"Potatoes",
+  "aktual":155903,
+  "pred":153318.0,
+  "metode":"Tren + iklim",
+  "bawah":148789.0,
+  "atas":169845.0
+ },
+ {
+  "Year":2002,
+  "Item":"Rice, paddy",
+  "aktual":44691,
+  "pred":43847.0,
+  "metode":"Tren + iklim",
+  "bawah":42552.0,
+  "atas":48574.0
+ },
+ {
+  "Year":2002,
+  "Item":"Soybeans",
+  "aktual":12360,
+  "pred":12504.0,
+  "metode":"Tren + iklim",
+  "bawah":12134.0,
+  "atas":13851.0
+ },
+ {
+  "Year":2002,
+  "Item":"Sweet potatoes",
+  "aktual":99940,
+  "pred":98560.0,
+  "metode":"Tren + iklim",
+  "bawah":95649.0,
+  "atas":109185.0
+ },
+ {
+  "Year":2005,
+  "Item":"Cassava",
+  "aktual":159224,
+  "pred":137888.0,
+  "metode":"Tren + iklim",
+  "bawah":133815.0,
+  "atas":152752.0
+ },
+ {
+  "Year":2005,
+  "Item":"Maize",
+  "aktual":34539,
+  "pred":33206.0,
+  "metode":"Tren + iklim",
+  "bawah":32225.0,
+  "atas":36785.0
+ },
+ {
+  "Year":2005,
+  "Item":"Potatoes",
+  "aktual":164014,
+  "pred":158237.0,
+  "metode":"Tren + iklim",
+  "bawah":153563.0,
+  "atas":175295.0
+ },
+ {
+  "Year":2005,
+  "Item":"Rice, paddy",
+  "aktual":45739,
+  "pred":44574.0,
+  "metode":"Tren + iklim",
+  "bawah":43258.0,
+  "atas":49379.0
+ },
+ {
+  "Year":2005,
+  "Item":"Soybeans",
+  "aktual":13006,
+  "pred":12833.0,
+  "metode":"Tren + iklim",
+  "bawah":12454.0,
+  "atas":14216.0
+ },
+ {
+  "Year":2005,
+  "Item":"Sweet potatoes",
+  "aktual":104128,
+  "pred":100923.0,
+  "metode":"Tren + iklim",
+  "bawah":97942.0,
+  "atas":111802.0
+ },
+ {
+  "Year":2006,
+  "Item":"Cassava",
+  "aktual":162829,
+  "pred":146977.0,
+  "metode":"Tren + iklim",
+  "bawah":142636.0,
+  "atas":162821.0
+ },
+ {
+  "Year":2006,
+  "Item":"Maize",
+  "aktual":34699,
+  "pred":35045.0,
+  "metode":"Tren + iklim",
+  "bawah":34010.0,
+  "atas":38823.0
+ },
+ {
+  "Year":2006,
+  "Item":"Potatoes",
+  "aktual":169363,
+  "pred":162306.0,
+  "metode":"Tren + iklim",
+  "bawah":157512.0,
+  "atas":179802.0
+ },
+ {
+  "Year":2006,
+  "Item":"Rice, paddy",
+  "aktual":46201,
+  "pred":45452.0,
+  "metode":"Tren + iklim",
+  "bawah":44109.0,
+  "atas":50351.0
+ },
+ {
+  "Year":2006,
+  "Item":"Soybeans",
+  "aktual":12878,
+  "pred":13135.0,
+  "metode":"Tren + iklim",
+  "bawah":12747.0,
+  "atas":14551.0
+ },
+ {
+  "Year":2006,
+  "Item":"Sweet potatoes",
+  "aktual":105267,
+  "pred":103307.0,
+  "metode":"Tren + iklim",
+  "bawah":100256.0,
+  "atas":114443.0
+ },
+ {
+  "Year":2007,
+  "Item":"Cassava",
+  "aktual":166362,
+  "pred":154709.0,
+  "metode":"Tren + iklim",
+  "bawah":150139.0,
+  "atas":171386.0
+ },
+ {
+  "Year":2007,
+  "Item":"Maize",
+  "aktual":36601,
+  "pred":36458.0,
+  "metode":"Tren + iklim",
+  "bawah":35381.0,
+  "atas":40388.0
+ },
+ {
+  "Year":2007,
+  "Item":"Potatoes",
+  "aktual":160919,
+  "pred":166557.0,
+  "metode":"Tren + iklim",
+  "bawah":161638.0,
+  "atas":184512.0
+ },
+ {
+  "Year":2007,
+  "Item":"Rice, paddy",
+  "aktual":47052,
+  "pred":46171.0,
+  "metode":"Tren + iklim",
+  "bawah":44807.0,
+  "atas":51148.0
+ },
+ {
+  "Year":2007,
+  "Item":"Soybeans",
+  "aktual":12908,
+  "pred":13309.0,
+  "metode":"Tren + iklim",
+  "bawah":12916.0,
+  "atas":14744.0
+ },
+ {
+  "Year":2007,
+  "Item":"Sweet potatoes",
+  "aktual":106643,
+  "pred":105261.0,
+  "metode":"Tren + iklim",
+  "bawah":102152.0,
+  "atas":116607.0
+ },
+ {
+  "Year":2008,
+  "Item":"Cassava",
+  "aktual":180950,
+  "pred":161558.0,
+  "metode":"Tren + iklim",
+  "bawah":156786.0,
+  "atas":178974.0
+ },
+ {
+  "Year":2008,
+  "Item":"Maize",
+  "aktual":40776,
+  "pred":38029.0,
+  "metode":"Tren + iklim",
+  "bawah":36906.0,
+  "atas":42128.0
+ },
+ {
+  "Year":2008,
+  "Item":"Potatoes",
+  "aktual":166719,
+  "pred":167628.0,
+  "metode":"Tren + iklim",
+  "bawah":162676.0,
+  "atas":185698.0
+ },
+ {
+  "Year":2008,
+  "Item":"Rice, paddy",
+  "aktual":48948,
+  "pred":46898.0,
+  "metode":"Tren + iklim",
+  "bawah":45513.0,
+  "atas":51953.0
+ },
+ {
+  "Year":2008,
+  "Item":"Soybeans",
+  "aktual":13119,
+  "pred":13441.0,
+  "metode":"Tren + iklim",
+  "bawah":13044.0,
+  "atas":14890.0
+ },
+ {
+  "Year":2008,
+  "Item":"Sweet potatoes",
+  "aktual":107743,
+  "pred":107028.0,
+  "metode":"Tren + iklim",
+  "bawah":103866.0,
+  "atas":118565.0
+ },
+ {
+  "Year":2009,
+  "Item":"Cassava",
+  "aktual":187461,
+  "pred":168380.0,
+  "metode":"Tren + iklim",
+  "bawah":163407.0,
+  "atas":186531.0
+ },
+ {
+  "Year":2009,
+  "Item":"Maize",
+  "aktual":42372,
+  "pred":39812.0,
+  "metode":"Tren + iklim",
+  "bawah":38636.0,
+  "atas":44104.0
+ },
+ {
+  "Year":2009,
+  "Item":"Potatoes",
+  "aktual":165123,
+  "pred":167906.0,
+  "metode":"Tren + iklim",
+  "bawah":162946.0,
+  "atas":186006.0
+ },
+ {
+  "Year":2009,
+  "Item":"Rice, paddy",
+  "aktual":49985,
+  "pred":47359.0,
+  "metode":"Tren + iklim",
+  "bawah":45960.0,
+  "atas":52464.0
+ },
+ {
+  "Year":2009,
+  "Item":"Soybeans",
+  "aktual":13483,
+  "pred":13441.0,
+  "metode":"Tren + iklim",
+  "bawah":13044.0,
+  "atas":14890.0
+ },
+ {
+  "Year":2009,
+  "Item":"Sweet potatoes",
+  "aktual":111920,
+  "pred":107453.0,
+  "metode":"Tren + iklim",
+  "bawah":104279.0,
+  "atas":119036.0
+ },
+ {
+  "Year":2010,
+  "Item":"Cassava",
+  "aktual":202174,
+  "pred":176809.0,
+  "metode":"Tren + iklim",
+  "bawah":171587.0,
+  "atas":195869.0
+ },
+ {
+  "Year":2010,
+  "Item":"Maize",
+  "aktual":44359,
+  "pred":41976.0,
+  "metode":"Tren + iklim",
+  "bawah":40736.0,
+  "atas":46500.0
+ },
+ {
+  "Year":2010,
+  "Item":"Potatoes",
+  "aktual":159445,
+  "pred":169220.0,
+  "metode":"Tren + iklim",
+  "bawah":164222.0,
+  "atas":187461.0
+ },
+ {
+  "Year":2010,
+  "Item":"Rice, paddy",
+  "aktual":50153,
+  "pred":48353.0,
+  "metode":"Tren + iklim",
+  "bawah":46925.0,
+  "atas":53565.0
+ },
+ {
+  "Year":2010,
+  "Item":"Soybeans",
+  "aktual":13726,
+  "pred":13635.0,
+  "metode":"Tren + iklim",
+  "bawah":13232.0,
+  "atas":15104.0
+ },
+ {
+  "Year":2010,
+  "Item":"Sweet potatoes",
+  "aktual":113272,
+  "pred":109591.0,
+  "metode":"Tren + iklim",
+  "bawah":106354.0,
+  "atas":121405.0
+ },
+ {
+  "Year":2011,
+  "Item":"Cassava",
+  "aktual":202955,
+  "pred":183288.0,
+  "metode":"Tren + iklim",
+  "bawah":177874.0,
+  "atas":203046.0
+ },
+ {
+  "Year":2011,
+  "Item":"Maize",
+  "aktual":45652,
+  "pred":43394.0,
+  "metode":"Tren + iklim",
+  "bawah":42112.0,
+  "atas":48072.0
+ },
+ {
+  "Year":2011,
+  "Item":"Potatoes",
+  "aktual":159562,
+  "pred":166007.0,
+  "metode":"Tren + iklim",
+  "bawah":161103.0,
+  "atas":183902.0
+ },
+ {
+  "Year":2011,
+  "Item":"Rice, paddy",
+  "aktual":49802,
+  "pred":48305.0,
+  "metode":"Tren + iklim",
+  "bawah":46878.0,
+  "atas":53512.0
+ },
+ {
+  "Year":2011,
+  "Item":"Soybeans",
+  "aktual":13681,
+  "pred":13588.0,
+  "metode":"Tren + iklim",
+  "bawah":13187.0,
+  "atas":15053.0
+ },
+ {
+  "Year":2011,
+  "Item":"Sweet potatoes",
+  "aktual":123289,
+  "pred":109575.0,
+  "metode":"Tren + iklim",
+  "bawah":106338.0,
+  "atas":121386.0
+ },
+ {
+  "Year":2012,
+  "Item":"Cassava",
+  "aktual":214018,
+  "pred":194705.0,
+  "metode":"Tren + iklim",
+  "bawah":188954.0,
+  "atas":215694.0
+ },
+ {
+  "Year":2012,
+  "Item":"Maize",
+  "aktual":48987,
+  "pred":46201.0,
+  "metode":"Tren + iklim",
+  "bawah":44836.0,
+  "atas":51181.0
+ },
+ {
+  "Year":2012,
+  "Item":"Potatoes",
+  "aktual":165820,
+  "pred":168442.0,
+  "metode":"Tren + iklim",
+  "bawah":163466.0,
+  "atas":186599.0
+ },
+ {
+  "Year":2012,
+  "Item":"Rice, paddy",
+  "aktual":51360,
+  "pred":49683.0,
+  "metode":"Tren + iklim",
+  "bawah":48215.0,
+  "atas":55038.0
+ },
+ {
+  "Year":2012,
+  "Item":"Soybeans",
+  "aktual":14854,
+  "pred":13956.0,
+  "metode":"Tren + iklim",
+  "bawah":13544.0,
+  "atas":15461.0
+ },
+ {
+  "Year":2012,
+  "Item":"Sweet potatoes",
+  "aktual":139290,
+  "pred":114737.0,
+  "metode":"Tren + iklim",
+  "bawah":111348.0,
+  "atas":127105.0
+ },
+ {
+  "Year":2013,
+  "Item":"Cassava",
+  "aktual":224601,
+  "pred":205457.0,
+  "metode":"Tren + iklim",
+  "bawah":199388.0,
+  "atas":227605.0
+ },
+ {
+  "Year":2013,
+  "Item":"Maize",
+  "aktual":48441,
+  "pred":48988.0,
+  "metode":"Tren + iklim",
+  "bawah":47540.0,
+  "atas":54268.0
+ },
+ {
+  "Year":2013,
+  "Item":"Potatoes",
+  "aktual":160184,
+  "pred":170663.0,
+  "metode":"Tren + iklim",
+  "bawah":165621.0,
+  "atas":189059.0
+ },
+ {
+  "Year":2013,
+  "Item":"Rice, paddy",
+  "aktual":51520,
+  "pred":50841.0,
+  "metode":"Tren + iklim",
+  "bawah":49339.0,
+  "atas":56321.0
+ },
+ {
+  "Year":2013,
+  "Item":"Soybeans",
+  "aktual":14161,
+  "pred":14397.0,
+  "metode":"Tren + iklim",
+  "bawah":13971.0,
+  "atas":15949.0
+ },
+ {
+  "Year":2013,
+  "Item":"Sweet potatoes",
+  "aktual":147465,
+  "pred":121136.0,
+  "metode":"Tren + iklim",
+  "bawah":117558.0,
+  "atas":134194.0
+ }
+]

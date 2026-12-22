@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+@theme {
+  --color-forest: #2d6650;
+  --color-forest-b: #00995e;
+  --color-gold: #eec044;
+  --color-mint: #f1ffef;
+  --color-ink: #001e08;
+
+  --color-forest-dark: color-mix(in oklab, #2d6650 75%, black);
+  --color-forest-light: color-mix(in oklab, #2d6650 55%, white);
+  --color-gold-dark: color-mix(in oklab, #eec044 80%, black);
+}

@@ -1,0 +1,254 @@
+{
+ "kualitas_data": {
+  "baris_mentah": 28242,
+  "baris_bersih": 13130,
+  "persen_dibuang": 53.5
+ },
+ "cara_evaluasi": {
+  "Cara lama: data belum bersih + split acak": {
+   "MAE": 4255.0,
+   "RMSE": 10643.0,
+   "R2": 0.984,
+   "MAE_rel_%": 5.4
+  },
+  "Data bersih + split acak": {
+   "MAE": 6663.0,
+   "RMSE": 13418.0,
+   "R2": 0.972,
+   "MAE_rel_%": 9.6
+  },
+  "Data bersih + split kronologis (uji 2009-2013)": {
+   "MAE": 12009.0,
+   "RMSE": 23498.0,
+   "R2": 0.928,
+   "MAE_rel_%": 14.8
+  }
+ },
+ "indonesia_metode": {
+  "Persistence": {
+   "MAE": 3348.0,
+   "RMSE": 5292.0,
+   "R2": 0.993,
+   "MAE_rel_%": 3.7
+  },
+  "Persistence + drift": {
+   "MAE": 2883.0,
+   "RMSE": 4721.0,
+   "R2": 0.994,
+   "MAE_rel_%": 3.2
+  },
+  "Persistence + drift + iklim": {
+   "MAE": 2744.0,
+   "RMSE": 4433.0,
+   "R2": 0.995,
+   "MAE_rel_%": 3.0
+  },
+  "Tren linear": {
+   "MAE": 6007.0,
+   "RMSE": 10059.0,
+   "R2": 0.975,
+   "MAE_rel_%": 6.6
+  },
+  "Tren + iklim": {
+   "MAE": 5546.0,
+   "RMSE": 9307.0,
+   "R2": 0.978,
+   "MAE_rel_%": 6.1
+  }
+ },
+ "indonesia_iklim_vs_tanpa": {
+  "Persistence + drift  vs  + iklim": {
+   "ΔMAE (kiri − kanan)": 139.0,
+   "CI95 bawah": -219.0,
+   "CI95 atas": 513.0,
+   "CI memuat 0?": true
+  },
+  "Tren linear  vs  + iklim": {
+   "ΔMAE (kiri − kanan)": 461.0,
+   "CI95 bawah": 238.0,
+   "CI95 atas": 710.0,
+   "CI memuat 0?": false
+  },
+  "Persistence  vs  Persistence + drift": {
+   "ΔMAE (kiri − kanan)": 465.0,
+   "CI95 bawah": 236.0,
+   "CI95 atas": 705.0,
+   "CI memuat 0?": false
+  },
+  "Tren linear  vs  Persistence + drift": {
+   "ΔMAE (kiri − kanan)": 3124.0,
+   "CI95 bawah": 1892.0,
+   "CI95 atas": 4260.0,
+   "CI memuat 0?": false
+  }
+ },
+ "indonesia_korelasi_iklim": {
+  "temp": {
+   "Pearson r": -0.053,
+   "p": 0.811,
+   "Spearman ρ": -0.039,
+   "p (Spearman)": 0.861,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "rain_basah": {
+   "Pearson r": 0.382,
+   "p": 0.072,
+   "Spearman ρ": 0.273,
+   "p (Spearman)": 0.208,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "rain_kering": {
+   "Pearson r": 0.096,
+   "p": 0.664,
+   "Spearman ρ": 0.125,
+   "p (Spearman)": 0.571,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "rad": {
+   "Pearson r": 0.034,
+   "p": 0.878,
+   "Spearman ρ": -0.029,
+   "p (Spearman)": 0.897,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "rh": {
+   "Pearson r": -0.033,
+   "p": 0.882,
+   "Spearman ρ": -0.001,
+   "p (Spearman)": 0.996,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "oni_djf": {
+   "Pearson r": 0.139,
+   "p": 0.526,
+   "Spearman ρ": 0.096,
+   "p (Spearman)": 0.665,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "oni_mam": {
+   "Pearson r": 0.249,
+   "p": 0.253,
+   "Spearman ρ": 0.226,
+   "p (Spearman)": 0.3,
+   "lolos Bonferroni (p<0.006)": false
+  },
+  "oni_son_prev": {
+   "Pearson r": -0.007,
+   "p": 0.973,
+   "Spearman ρ": 0.047,
+   "p (Spearman)": 0.833,
+   "lolos Bonferroni (p<0.006)": false
+  }
+ },
+ "indonesia_vs_model_global": {
+  "Persistence + drift": 3254.0,
+  "Persistence + drift + iklim": 3295.0,
+  "Global B1 (Random Forest)": 3666.0,
+  "Persistence": 3907.0,
+  "Global A1 (Extra Trees)": 7444.0,
+  "Tren + iklim": 7586.0,
+  "Tren linear": 7982.0
+ },
+ "global_pentingnya_fitur": {
+  "Tahun (tren)": 0.0,
+  "Pestisida": 435.0,
+  "Negara (Area)": 464.0,
+  "Iklim (suhu, hujan)": 918.0,
+  "Jenis tanaman (Item)": 2306.0,
+  "Riwayat panen (lag1, roll3)": 73158.0
+ },
+ "global_efek_suhu_persen_per_C": -1.48,
+ "global_efek_suhu_p": 0.0176,
+ "global_efek_suhu_per_tanaman": {
+  "Cassava": {
+   "n": 859,
+   "negara": 41,
+   "β suhu": 0.0129,
+   "CI95 bawah": -0.0151,
+   "CI95 atas": 0.0409,
+   "p": 0.3655,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Maize": {
+   "n": 1847,
+   "negara": 92,
+   "β suhu": -0.0361,
+   "CI95 bawah": -0.0664,
+   "CI95 atas": -0.0058,
+   "p": 0.0197,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Plantains and others": {
+   "n": 423,
+   "negara": 21,
+   "β suhu": 0.0127,
+   "CI95 bawah": -0.0103,
+   "CI95 atas": 0.0358,
+   "p": 0.2788,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Potatoes": {
+   "n": 1904,
+   "negara": 95,
+   "β suhu": -0.002,
+   "CI95 bawah": -0.0133,
+   "CI95 atas": 0.0093,
+   "p": 0.7343,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Rice, paddy": {
+   "n": 1368,
+   "negara": 68,
+   "β suhu": 0.0122,
+   "CI95 bawah": -0.0111,
+   "CI95 atas": 0.0354,
+   "p": 0.306,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Sorghum": {
+   "n": 1301,
+   "negara": 67,
+   "β suhu": -0.0161,
+   "CI95 bawah": -0.075,
+   "CI95 atas": 0.0429,
+   "p": 0.5934,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Soybeans": {
+   "n": 1129,
+   "negara": 57,
+   "β suhu": -0.055,
+   "CI95 bawah": -0.0894,
+   "CI95 atas": -0.0207,
+   "p": 0.0017,
+   "signifikan (Bonferroni 0,05/10)": true
+  },
+  "Sweet potatoes": {
+   "n": 1059,
+   "negara": 53,
+   "β suhu": -0.0024,
+   "CI95 bawah": -0.0297,
+   "CI95 atas": 0.0249,
+   "p": 0.8633,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Wheat": {
+   "n": 1648,
+   "negara": 82,
+   "β suhu": -0.0121,
+   "CI95 bawah": -0.0297,
+   "CI95 atas": 0.0056,
+   "p": 0.1796,
+   "signifikan (Bonferroni 0,05/10)": false
+  },
+  "Yams": {
+   "n": 413,
+   "negara": 21,
+   "β suhu": 0.0582,
+   "CI95 bawah": -0.0213,
+   "CI95 atas": 0.1378,
+   "p": 0.1512,
+   "signifikan (Bonferroni 0,05/10)": false
+  }
+ }
+}
