@@ -2,9 +2,21 @@ import { useState } from "react";
 import Sidebar from "./components/Sidebar";
 import TopNav from "./components/TopNav";
 import Overview from "./components/overview/dataOverview";
+import ClimatePage from "./components/climate/ClimatePage";
+import RisksPage from "./components/risks/RisksPage";
+import AboutPage from "./components/about/AboutPage";
+
+// Which component to show for each sidebar item
+const PAGES = {
+  Dashboard: Overview,
+  Climate: ClimatePage,
+  Risks: RisksPage,
+  About: AboutPage,
+};
 
 export default function App() {
   const [activeNav, setActiveNav] = useState("Dashboard");
+  const Page = PAGES[activeNav];
 
   return (
     <div className="size-full flex bg-mint">
@@ -15,10 +27,10 @@ export default function App() {
 
         <main className="flex-1 overflow-auto p-6">
           <div className="max-w-[1600px] mx-auto space-y-6">
-            {activeNav === "Dashboard" ? (
-              <Overview />
+            {Page ? (
+              <Page />
             ) : (
-              // The other sidebar pages are not built yet
+              // Predictions is not built yet
               <div className="bg-white rounded-xl p-8 shadow-sm border border-forest/20 text-ink/60">
                 The "{activeNav}" page is not built yet.
               </div>
